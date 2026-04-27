@@ -1,0 +1,15 @@
+.container {
+    display: flex;
+    justify-content: space-between;  /* eixo principal */
+    align-items: center;           /* eixo cruzado */
+    gap: 10px;                       /* espaço entre itens */
+}
+
+.item {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;  /* 3 colunas */
+    gap: 15px;
+}
+
+.azul {background: #00274D}
+.vermelho {background: #E8505B}
